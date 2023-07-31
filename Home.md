@@ -4,4 +4,6 @@ Vídeo de instalação do sistema Invest: https://www.youtube.com/watch?v=S2CfAT
 
 Vídeo Cadastros Básicos : https://youtu.be/TJ8TIc-vOVU
 
+Vídeo  configuração de atualização de ativos: https://youtu.be/vxneZWvhMf4
+
 
